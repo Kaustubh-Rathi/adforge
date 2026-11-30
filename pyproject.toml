@@ -13,7 +13,7 @@ dependencies = [
     "langgraph-checkpoint-postgres>=3.2.1",
     "langgraph-checkpoint-redis>=0.6.0",
     "langchain>=1.5.2",
-    "langchain-core>=1.8.4",
+    "langchain-core>=1.8.5",
     "langchain-mcp-adapters>=0.3.2",   # MCP <-> LangChain tool bridge
     "pyyaml>=6.0.3",                   # policy rules + MCP config
 
