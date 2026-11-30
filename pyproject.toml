@@ -71,7 +71,7 @@ dev = [
     "pytest-timeout>=2.4.0",
     "pytest-mock>=3.17.0",
     "respx>=0.23.1",
-    "fakeredis>=2.40.0",
+    "fakeredis>=2.41.0",
     "curl_cffi>=0.17.0",
     "embedded-postgres>=18.6.3",
     # Pinned to a minor series: ruff's formatter output changes between
