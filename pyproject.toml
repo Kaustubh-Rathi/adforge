@@ -9,11 +9,11 @@ authors = [{ name = "AdForge Contributors" }]
 
 dependencies = [
     # --- Agent orchestration ---
-    "langgraph>=1.2.24",
+    "langgraph>=1.2.25",
     "langgraph-checkpoint-postgres>=3.2.1",
     "langgraph-checkpoint-redis>=0.6.0",
     "langchain>=1.5.2",
-    "langchain-core>=1.8.4",
+    "langchain-core>=1.9.0",
     "langchain-mcp-adapters>=0.3.2",   # MCP <-> LangChain tool bridge
     "pyyaml>=6.0.3",                   # policy rules + MCP config
 
