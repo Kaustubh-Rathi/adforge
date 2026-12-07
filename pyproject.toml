@@ -15,30 +15,30 @@ dependencies = [
     "langchain>=1.5.2",
     "langchain-core>=1.8.4",
     "langchain-mcp-adapters>=0.3.2",   # MCP <-> LangChain tool bridge
-    "pyyaml>=6.0.3",                   # policy rules + MCP config
+    "pyyaml>=6.0.4",                   # policy rules + MCP config
 
     # --- MCP (official SDK) ---
     # Held at 1.x deliberately: the 2.x major is not covered by the test suite
     # yet, so it is bumped in its own change once the MCP servers are migrated.
-    "mcp>=1.0.0",
-    "httpx>=0.28.1",
+    "mcp>=2.3.0",
+    "httpx>=0.29.0",
 
     # --- LLM providers ---
-    "openai>=3.57.0",
-    "anthropic>=2.11.0",
+    "openai>=3.63.0",
+    "anthropic>=2.17.0",
 
     # --- API ---
-    "fastapi>=0.165.0",
-    "uvicorn[standard]>=0.54.0",
+    "fastapi>=0.165.1",
+    "uvicorn[standard]>=0.55.0",
     "pydantic>=2.14.4",
-    "pydantic-settings>=2.16.3",
+    "pydantic-settings>=2.16.4",
 
     # --- Storage ---
     "sqlalchemy[asyncio]>=2.1.9",
     "asyncpg>=0.32.0",
     "psycopg[binary,pool]>=3.3.9",    # LangGraph Postgres checkpointer
     "alembic>=1.20.1",
-    "redis>=8.1.0",
+    "redis>=8.2.0",
 
     # --- Tooling ---
     "tenacity>=9.2.1",
@@ -54,14 +54,14 @@ dependencies = [
 platforms = [
     "google-ads>=35.1.0",
     "google-auth-oauthlib>=1.5.0",
-    "facebook-business>=27.0.0",
+    "facebook-business>=27.0.1",
     "tavily-python>=0.8.5",
 ]
 
 dashboard = [
-    "streamlit>=1.67.0",
-    "plotly>=7.1.0",
-    "pandas>=3.1.1",
+    "streamlit>=1.68.0",
+    "plotly>=7.2.0",
+    "pandas>=3.1.2",
 ]
 
 dev = [
